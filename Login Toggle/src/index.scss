@@ -25,6 +25,13 @@ body {
   gap: 3rem;
   text-align: center;
 
+  .renderContainer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
   .logout {
     width: 100%;
 

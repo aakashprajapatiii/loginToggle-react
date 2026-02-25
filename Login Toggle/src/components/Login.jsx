@@ -1,11 +1,11 @@
 
 
-const Login = () => {
+const Login = (props) => {
   return (
     <div className="login">
 
         <h4>You are successfully logged in.</h4>
-        <button className="logoutbtn">Logout</button>
+        <button onClick={props.logoutHandler} className="logoutbtn">Logout</button>
 
     </div>
   )
