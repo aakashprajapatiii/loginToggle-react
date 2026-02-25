@@ -11,7 +11,7 @@ const App = () => {
 
       <h1>{islogin ? "👋 You are currently logged out" : "Welcome Back 👋"}</h1>
       
-      {/* <Logout/> */}
+      <Logout/>
       <Login/>
 
     </div>

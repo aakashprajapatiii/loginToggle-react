@@ -1,10 +1,17 @@
 
 
 const Logout = () => {
+
+
+  function submitHandler(dets){
+    dets.preventDefault();
+  }
+
+
   return (
     <div className='logout'>
 
-        <form>
+        <form onClick={(dets) => { submitHandler(dets) }}>
             <input type="text" placeholder='username'/>
             <input type="password" placeholder='password'/>
             <button className="loginbtn">Login</button>
